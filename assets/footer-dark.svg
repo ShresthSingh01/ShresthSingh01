@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 146" width="1200" height="146" role="img" aria-label="Neon Void Futuristic Footer">
+<title>Neon Void Futuristic Footer</title>
+<defs>
+
+  <linearGradient id="fBg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#04050a"/>
+    <stop offset="100%" stop-color="#06080f"/>
+  </linearGradient>
+  <linearGradient id="fBeam" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#00e5ff" stop-opacity="0"/>
+    <stop offset="30%" stop-color="#00e5ff" stop-opacity="1"/>
+    <stop offset="70%" stop-color="#8b5cf6" stop-opacity="1"/>
+    <stop offset="100%" stop-color="#ec4899" stop-opacity="0"/>
+  </linearGradient>
+  <clipPath id="fClip">
+    <rect x="0.75" y="0.75" width="1198.5" height="144.5" rx="18"/>
+  </clipPath>
+
+</defs>
+<style>
+
+  .ft-m { font-family: 'Segoe UI', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif; font-size: 17px; font-weight: 700; fill: #f8fafc; text-anchor: middle; }
+  .ft-s { font-family: 'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace; font-size: 12px; fill: #94a3b8; text-anchor: middle; letter-spacing: 0.7px; }
+  .beam { stroke-dasharray: 280 920; animation: beamMove 4.6s linear infinite; }
+  @keyframes beamMove { to { stroke-dashoffset: -1200; } }
+
+</style>
+
+<g clip-path="url(#fClip)">
+  <rect width="1200" height="146" fill="url(#fBg)"/>
+  <line x1="0" y1="24" x2="1200" y2="24" stroke="#1e2a4a" stroke-width="1"/>
+  <line x1="0" y1="24" x2="1200" y2="24" stroke="url(#fBeam)" stroke-width="2.6" class="beam"/>
+  <text x="600.0" y="76" class="ft-m">Building real-world GenAI &amp; Agentic prototypes — one commit at a time.</text>
+  <text x="600.0" y="106" class="ft-s">GITHUB: SHRESTHSINGH01  ·  LINKEDIN: SHRESTHSINGH29  ·  SHRESTHSINGH112233@GMAIL.COM</text>
+  <rect x="0.75" y="0.75" width="1198.5" height="144.5" rx="18" fill="none" stroke="#1e2a4a" stroke-width="1.3"/>
+</g>
+
+</svg>

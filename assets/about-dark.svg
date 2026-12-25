@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 290" width="1200" height="290" role="img" aria-label="About and Collaboration Matrix">
+<title>About and Collaboration Matrix</title>
+<defs>
+
+  <linearGradient id="abBg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#06080f"/>
+    <stop offset="100%" stop-color="#04050a"/>
+  </linearGradient>
+  <clipPath id="abClip">
+    <rect x="0.75" y="0.75" width="1198.5" height="288.5" rx="18"/>
+  </clipPath>
+
+</defs>
+<style>
+
+  .ab-head { font-family: 'Segoe UI', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif; font-size: 24px; font-weight: 700; fill: #f8fafc; letter-spacing: -0.3px; }
+  .ab-sub { font-family: 'Segoe UI', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif; font-size: 14.5px; fill: #94a3b8; }
+  .ct { font-family: 'Segoe UI', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif; font-size: 15.5px; font-weight: 700; fill: #f8fafc; }
+  .cb { font-family: 'Segoe UI', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif; font-size: 13.5px; fill: #cbd5e1; }
+  .ab-a { animation: abBob 6.8s ease-in-out 0s infinite; }
+  .ab-b { animation: abBob 6.8s ease-in-out -1.7s infinite; }
+  .ab-c { animation: abBob 6.8s ease-in-out -3.4s infinite; }
+  .ab-d { animation: abBob 6.8s ease-in-out -5.1s infinite; }
+  @keyframes abBob {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-4px); }
+  }
+
+</style>
+
+<g clip-path="url(#abClip)">
+  <rect width="1200" height="290" fill="url(#abBg)"/>
+  <text x="36" y="46" class="ab-head">About &amp; Collaboration</text>
+  <text x="36" y="72" class="ab-sub">Exploring how Generative AI + Agentic workflows solve real-world problems — even with beginner-level tools.</text>
+  <g class="ab-a"><rect x="40" y="108" width="264" height="152" rx="12" fill="#000000" opacity="0.65"/><rect x="36" y="102" width="264" height="152" rx="12" fill="#0d1324" stroke="#2e416e" stroke-width="1.2"/><rect x="56" y="120" width="36" height="36" rx="9" fill="#090e1b" stroke="#00e5ff" stroke-width="1"/><g transform="translate(62, 126)"><g fill="none" stroke="#00e5ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></g></g><text x="104" y="144" class="ct">Based In</text><line x1="56" y1="166" x2="280" y2="166" stroke="#1e2a4a" stroke-width="1"/><text x="58" y="190" class="cb">India</text>
+<text x="58" y="211" class="cb">Turning raw ideas into</text>
+<text x="58" y="232" class="cb">working AI prototypes</text></g><g class="ab-b"><rect x="328" y="108" width="264" height="152" rx="12" fill="#000000" opacity="0.65"/><rect x="324" y="102" width="264" height="152" rx="12" fill="#0d1324" stroke="#2e416e" stroke-width="1.2"/><rect x="344" y="120" width="36" height="36" rx="9" fill="#090e1b" stroke="#a78bfa" stroke-width="1"/><g transform="translate(350, 126)"><g fill="none" stroke="#a78bfa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></g></g><text x="392" y="144" class="ct">Currently Learning</text><line x1="344" y1="166" x2="568" y2="166" stroke="#1e2a4a" stroke-width="1"/><text x="346" y="190" class="cb">Agentic AI workflows</text>
+<text x="346" y="211" class="cb">Core ML concepts</text>
+<text x="346" y="232" class="cb">Applied GenAI systems</text></g><g class="ab-c"><rect x="616" y="108" width="264" height="152" rx="12" fill="#000000" opacity="0.65"/><rect x="612" y="102" width="264" height="152" rx="12" fill="#0d1324" stroke="#2e416e" stroke-width="1.2"/><rect x="632" y="120" width="36" height="36" rx="9" fill="#090e1b" stroke="#ec4899" stroke-width="1"/><g transform="translate(638, 126)"><g fill="none" stroke="#ec4899" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8.5" cy="8.5" r="3"/><circle cx="16.5" cy="9.5" r="2.5"/><path d="M3 19c0-3 2.5-5 5.5-5s5.5 2 5.5 5M14.5 19c0-2.2 1.7-3.8 4-3.8 1.2 0 2.3.5 2.8 1.4"/></g></g><text x="680" y="144" class="ct">Collaborating On</text><line x1="632" y1="166" x2="856" y2="166" stroke="#1e2a4a" stroke-width="1"/><text x="634" y="190" class="cb">GenAI &amp; LLM-based apps</text>
+<text x="634" y="211" class="cb">AI dashboards &amp; tools</text>
+<text x="634" y="232" class="cb">Hackathons &amp; open-source</text></g><g class="ab-d"><rect x="904" y="108" width="264" height="152" rx="12" fill="#000000" opacity="0.65"/><rect x="900" y="102" width="264" height="152" rx="12" fill="#0d1324" stroke="#2e416e" stroke-width="1.2"/><rect x="920" y="120" width="36" height="36" rx="9" fill="#090e1b" stroke="#00e5ff" stroke-width="1"/><g transform="translate(926, 126)"><g fill="none" stroke="#00e5ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></g></g><text x="968" y="144" class="ct">Direct Contact</text><line x1="920" y1="166" x2="1144" y2="166" stroke="#1e2a4a" stroke-width="1"/><text x="922" y="190" class="cb">shresthsingh112233</text>
+<text x="922" y="211" class="cb">@gmail.com</text>
+<text x="922" y="232" class="cb">User-first AI ideas</text></g>
+  <rect x="0.75" y="0.75" width="1198.5" height="288.5" rx="18" fill="none" stroke="#1e2a4a" stroke-width="1.3"/>
+</g>
+
+</svg>

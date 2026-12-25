@@ -1,0 +1,53 @@
+{
+  "login": "ShresthSingh01",
+  "public_repos": 20,
+  "followers": 9,
+  "following": 11,
+  "total_stars": 7,
+  "total_forks": 3,
+  "languages": [
+    { "name": "Python", "count": 8 },
+    { "name": "TypeScript", "count": 5 },
+    { "name": "JavaScript", "count": 3 },
+    { "name": "C", "count": 2 },
+    { "name": "HTML", "count": 1 }
+  ],
+  "featured": [
+    {
+      "name": "Nagrik-AI",
+      "short_name": "Nagrik-AI",
+      "description": "Civic & citizen-facing AI assistant built in Python.",
+      "language": "Python",
+      "stars": 3,
+      "forks": 1,
+      "url": "https://github.com/ShresthSingh01/Nagrik-AI"
+    },
+    {
+      "name": "Virex-SmartResumeParserAndAiInterviewer",
+      "short_name": "Virex AI Interviewer",
+      "description": "Smart resume parser paired with an AI mock interviewer.",
+      "language": "Python",
+      "stars": 2,
+      "forks": 1,
+      "url": "https://github.com/ShresthSingh01/Virex-SmartResumeParserAndAiInterviewer"
+    },
+    {
+      "name": "CineSins-Movie-Discovery-and-Review-Platform",
+      "short_name": "CineSins Platform",
+      "description": "Movie discovery and review platform built with TypeScript.",
+      "language": "TypeScript",
+      "stars": 1,
+      "forks": 0,
+      "url": "https://github.com/ShresthSingh01/CineSins-Movie-Discovery-and-Review-Platform"
+    },
+    {
+      "name": "AI-MemeGenerator",
+      "short_name": "AI Meme Generator",
+      "description": "Interactive GenAI meme creation studio in JavaScript.",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "url": "https://github.com/ShresthSingh01/AI-MemeGenerator"
+    }
+  ]
+}

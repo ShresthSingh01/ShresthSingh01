@@ -1,36 +1,99 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Shresth singh
-======================================================================================================================================
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img src="./assets/hero-dark.svg" alt="Shresth Singh - Neon Void 3D Futuristic Profile Hero" width="100%" />
+  </picture>
+</div>
 
-Technologist,VibeCoding,Hackathons
-----------------------------------
-
-I’m a curious engineering student who loves turning ideas into working prototypes.
-
-Currently exploring how Generative AI + Agentic workflows can solve real-world problems — even with beginner-level tools.
-
-* 🌍  I'm based in India
-* ✉️  You can contact me at [shresthsingh112233@gmail.com](mailto:shresthsingh112233@gmail.com)
-* 🧠  I'm currently learning Agentic AI and ML concepts
-* 👥  I'm looking to collaborate on GenAI / LLM-based apps AI-powered dashboards & tools Hackathons, open-source beginner projects Creative AI ideas that focus on real users, not just models
-* 💬  Ask me about "Frenzy, suspicion, chaos, danger... they're all just part of the job description."
-
-<p align="left">
-<a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" alt="C" title="C" width="36" height="36" /></a><a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" alt="C++" title="C++" width="36" height="36" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="36" height="36" /></a><a href="https://go.dev/doc/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/go-colored.svg" alt="Go" title="Go" width="36" height="36" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" alt="Python" title="Python" width="36" height="36" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" alt="HTML5" title="HTML5" width="36" height="36" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" alt="React" title="React" width="36" height="36" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" alt="CSS3" title="CSS3" width="36" height="36" /></a><a href="https://vitejs.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vite-colored.svg" alt="Vite" title="Vite" width="36" height="36" /></a><a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/fastapi-colored.svg" alt="Fast API" title="Fast API" width="36" height="36" /></a><a href="https://graphql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/graphql-colored.svg" alt="GraphQL" title="GraphQL" width="36" height="36" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" alt="MySQL" title="MySQL" width="36" height="36" /></a><a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" alt="MongoDB" title="MongoDB" width="36" height="36" /></a><a href="https://supabase.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/supabase-colored.svg" alt="Supabase" title="Supabase" width="36" height="36" /></a><a href="https://flask.palletsprojects.com/en/3.0.x/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/flask-colored-dark.svg" alt="Flask" title="Flask" width="36" height="36" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" alt="NodeJS" title="NodeJS" width="36" height="36" /></a><a href="https://cloud.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/googlecloud-colored.svg" alt="Google Cloud" title="Google Cloud" width="36" height="36" /></a><a href="https://huggingface.co/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/huggingface-colored-dark.svg" alt="Hugging Face" title="Hugging Face" width="36" height="36" /></a><a href="https://aws.amazon.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/aws-colored-dark.svg" alt="Amazon Web Services" title="Amazon Web Services" width="36" height="36" /></a>
+<p align="center">
+  <a href="https://github.com/ShresthSingh01" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/GitHub-ShresthSingh01-06080f?style=for-the-badge&logo=github&logoColor=00e5ff" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/shresthsingh29" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/LinkedIn-shresthsingh29-06080f?style=for-the-badge&logo=linkedin&logoColor=8b5cf6" alt="LinkedIn" />
+  </a>
+  <a href="mailto:shresthsingh112233@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Connect-06080f?style=for-the-badge&logo=gmail&logoColor=ec4899" alt="Email" />
+  </a>
 </p>
 
-### Socials
+<br />
 
-<p align="left"> <a href="https://www.github.com/ShresthSingh01" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a> <a href="https://www.linkedin.com/in/shresthsingh29" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /> </picture> </a></p>
-### Badges
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/quotes-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/quotes-light.svg" />
+    <img src="./assets/quotes-dark.svg" alt="Signature Quote and Rotating Terminal Quotes" width="100%" />
+  </picture>
+</div>
 
-<b>My GitHub Stats</b>
+<br />
 
-<a href="http://www.github.com/ShresthSingh01"><img src="https://github-readme-stats.vercel.app/api?username=ShresthSingh01&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="ShresthSingh01's GitHub stats" /></a>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg" />
+    <img src="./assets/about-dark.svg" alt="About and Collaboration Matrix" width="100%" />
+  </picture>
+</div>
 
-<a href="http://www.github.com/ShresthSingh01"><img src="https://github-readme-streak-stats.herokuapp.com/?user=ShresthSingh01&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
+<br />
 
-<a href="https://github.com/ShresthSingh01" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShresthSingh01&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech-stack-light.svg" />
+    <img src="./assets/tech-stack-dark.svg" alt="Orbital Neon Tech Stack Matrix" width="100%" />
+  </picture>
+</div>
 
-<b>Top Repositories</b>
+<br />
 
-<div width="100%" align="center"></div><br /><br /><br /><br /><br /><br /><br />
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-3d-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/contrib-3d-light.svg" />
+    <img src="./assets/contrib-3d-dark.svg" alt="3D Isometric Contribution Landscape" width="100%" />
+  </picture>
+</div>
+
+<br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-light.svg" />
+    <img src="./assets/telemetry-dark.svg" alt="Live GitHub Telemetry and Top Languages" width="100%" />
+  </picture>
+</div>
+
+<br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/repos-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/repos-light.svg" />
+    <img src="./assets/repos-dark.svg" alt="Featured Repositories Deck" width="100%" />
+  </picture>
+</div>
+
+<p align="center">
+  <a href="https://github.com/ShresthSingh01/Nagrik-AI"><strong>Nagrik-AI</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/ShresthSingh01/Virex-SmartResumeParserAndAiInterviewer"><strong>Virex AI Interviewer</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/ShresthSingh01/CineSins-Movie-Discovery-and-Review-Platform"><strong>CineSins Platform</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/ShresthSingh01/AI-MemeGenerator"><strong>AI Meme Generator</strong></a>
+</p>
+
+<br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+    <img src="./assets/footer-dark.svg" alt="Neon Void Futuristic Footer" width="100%" />
+  </picture>
+</div>

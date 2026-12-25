@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 270" width="1200" height="270" role="img" aria-label="Live GitHub Telemetry and Top Languages">
+<title>Live GitHub Telemetry and Top Languages</title>
+<defs>
+
+  <linearGradient id="tmBg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#06080f"/>
+    <stop offset="100%" stop-color="#04050a"/>
+  </linearGradient>
+  <clipPath id="tmClip">
+    <rect x="0.75" y="0.75" width="1198.5" height="268.5" rx="18"/>
+  </clipPath>
+
+</defs>
+<style>
+
+  .tm-h { font-family: 'Segoe UI', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif; font-size: 24px; font-weight: 700; fill: #f8fafc; letter-spacing: -0.3px; }
+  .m-lbl { font-family: 'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace; font-size: 11.5px; font-weight: 600; fill: #94a3b8; letter-spacing: 0.8px; }
+  .m-val { font-family: 'Segoe UI', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif; font-size: 42px; font-weight: 800; fill: #f8fafc; letter-spacing: -1px; }
+  .l-name { font-family: 'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace; font-size: 12.5px; font-weight: 600; fill: #f8fafc; }
+  .l-pct { font-family: 'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace; font-size: 12px; fill: #94a3b8; text-anchor: end; }
+  .bar-grow { transform-box: fill-box; transform-origin: left center; animation: bGrow 1.4s cubic-bezier(0.22,1,0.36,1) both; }
+  @keyframes bGrow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+</style>
+
+<g clip-path="url(#tmClip)">
+  <rect width="1200" height="270" fill="url(#tmBg)"/>
+  <text x="36" y="48" class="tm-h">Live GitHub Telemetry</text>
+  <text x="740" y="48" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="12.5" font-weight="700" fill="#00e5ff" letter-spacing="0.8">TOP LANGUAGES BY REPOSITORY</text>
+  <rect x="36" y="94" width="154" height="140" rx="14" fill="#0d1324" stroke="#2e416e" stroke-width="1.2"/><circle cx="58" cy="122" r="4" fill="#00e5ff"/><text x="70" y="126" class="m-lbl">PUBLIC REPOS</text><text x="58" y="196" class="m-val">20</text><line x1="58" y1="214" x2="168" y2="214" stroke="#00e5ff" stroke-width="2" opacity="0.65" stroke-linecap="round"/><rect x="204" y="94" width="154" height="140" rx="14" fill="#0d1324" stroke="#2e416e" stroke-width="1.2"/><circle cx="226" cy="122" r="4" fill="#a78bfa"/><text x="238" y="126" class="m-lbl">TOTAL STARS</text><text x="226" y="196" class="m-val">7</text><line x1="226" y1="214" x2="336" y2="214" stroke="#a78bfa" stroke-width="2" opacity="0.65" stroke-linecap="round"/><rect x="372" y="94" width="154" height="140" rx="14" fill="#0d1324" stroke="#2e416e" stroke-width="1.2"/><circle cx="394" cy="122" r="4" fill="#ec4899"/><text x="406" y="126" class="m-lbl">FOLLOWERS</text><text x="394" y="196" class="m-val">9</text><line x1="394" y1="214" x2="504" y2="214" stroke="#ec4899" stroke-width="2" opacity="0.65" stroke-linecap="round"/><rect x="540" y="94" width="154" height="140" rx="14" fill="#0d1324" stroke="#2e416e" stroke-width="1.2"/><circle cx="562" cy="122" r="4" fill="#00e5ff"/><text x="574" y="126" class="m-lbl">TOTAL FORKS</text><text x="562" y="196" class="m-val">3</text><line x1="562" y1="214" x2="672" y2="214" stroke="#00e5ff" stroke-width="2" opacity="0.65" stroke-linecap="round"/>
+  <rect x="716" y="76" width="452" height="164" rx="14" fill="#0d1324" stroke="#1e2a4a" stroke-width="1.2"/>
+  <text x="740" y="115" class="l-name">Python</text><rect x="838" y="104" width="310" height="12" rx="6" fill="#090e1b" stroke="#1e2a4a" stroke-width="0.8"/><rect x="838" y="104" width="130.5" height="12" rx="6" fill="#00e5ff" class="bar-grow" style="animation-delay:0.00s"/><text x="1150" y="115" class="l-pct" dx="0">42%</text><text x="740" y="143" class="l-name">TypeScript</text><rect x="838" y="132" width="310" height="12" rx="6" fill="#090e1b" stroke="#1e2a4a" stroke-width="0.8"/><rect x="838" y="132" width="81.6" height="12" rx="6" fill="#8b5cf6" class="bar-grow" style="animation-delay:0.12s"/><text x="1150" y="143" class="l-pct" dx="0">26%</text><text x="740" y="171" class="l-name">JavaScript</text><rect x="838" y="160" width="310" height="12" rx="6" fill="#090e1b" stroke="#1e2a4a" stroke-width="0.8"/><rect x="838" y="160" width="48.9" height="12" rx="6" fill="#f59e0b" class="bar-grow" style="animation-delay:0.24s"/><text x="1150" y="171" class="l-pct" dx="0">16%</text><text x="740" y="199" class="l-name">C</text><rect x="838" y="188" width="310" height="12" rx="6" fill="#090e1b" stroke="#1e2a4a" stroke-width="0.8"/><rect x="838" y="188" width="32.6" height="12" rx="6" fill="#60a5fa" class="bar-grow" style="animation-delay:0.36s"/><text x="1150" y="199" class="l-pct" dx="0">11%</text><text x="740" y="227" class="l-name">HTML</text><rect x="838" y="216" width="310" height="12" rx="6" fill="#090e1b" stroke="#1e2a4a" stroke-width="0.8"/><rect x="838" y="216" width="16.3" height="12" rx="6" fill="#ec4899" class="bar-grow" style="animation-delay:0.48s"/><text x="1150" y="227" class="l-pct" dx="0">5%</text>
+  <rect x="0.75" y="0.75" width="1198.5" height="268.5" rx="18" fill="none" stroke="#1e2a4a" stroke-width="1.3"/>
+</g>
+
+</svg>

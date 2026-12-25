@@ -1,0 +1,75 @@
+name: Refresh Neon Void 3D Profile
+
+on:
+  schedule:
+    # Run once daily at 00:00 UTC
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh-profile:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate live 3D Isometric Contribution Graph (Neon Void)
+        uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: |
+            [
+              {
+                "type": "normal",
+                "fileName": "contrib-3d-dark.svg",
+                "backgroundColor": "#06080f",
+                "foregroundColor": "#f8fafc",
+                "strongColor": "#00e5ff",
+                "weakColor": "#94a3b8",
+                "radarColor": "#8b5cf6",
+                "growingAnimation": true,
+                "contribColors": [
+                  "#111930",
+                  "#312e81",
+                  "#5b21b6",
+                  "#0284c7",
+                  "#00e5ff"
+                ]
+              },
+              {
+                "type": "normal",
+                "fileName": "contrib-3d-light.svg",
+                "backgroundColor": "#f4f7fc",
+                "foregroundColor": "#0b1220",
+                "strongColor": "#0284c7",
+                "weakColor": "#475569",
+                "radarColor": "#7c3aed",
+                "growingAnimation": true,
+                "contribColors": [
+                  "#dce5f3",
+                  "#c4b5fd",
+                  "#7c3aed",
+                  "#0ea5e9",
+                  "#0284c7"
+                ]
+              }
+            ]
+
+      - name: Move live 3D contribution graphs into assets/
+        run: |
+          mkdir -p assets
+          cp profile-3d-contrib/contrib-3d-dark.svg assets/contrib-3d-dark.svg
+          cp profile-3d-contrib/contrib-3d-light.svg assets/contrib-3d-light.svg
+          rm -rf profile-3d-contrib
+
+      - name: Commit updated 3D visuals
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/contrib-3d-dark.svg assets/contrib-3d-light.svg
+          git diff --staged --quiet || git commit -m "chore: refresh live 3D contribution graph [skip ci]"
+          git push
